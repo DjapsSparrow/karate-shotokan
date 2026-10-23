@@ -11,6 +11,15 @@
 - **Objectif prochain** : Articles de blog SEO (structure /content/) et remplacement des bannières de ceintures restantes.
 - **Dernière action** : Correction des labels de prix et mise à jour des statistiques globales (7 formations, 200+ vidéos, 13 katas).
 
+
+<!-- ROBIN-AUTO-SYNC-START -->
+### 🔄 Auto-Rattrapage Robin (2026-10-23 — Synchronisé avec Git & Fichiers)
+- `2026-10-09` (`53c9b37`) : fix(security): update dependencies to astro ^7.3.8 and sharp ^0.35.5 (0 vulnerabilities)
+- `2026-09-23` (`d83c4a6`) : ci: modernize deployment workflow with auto-detecting ssh-key & keyscan
+- `2026-09-15` (`066e301`) : ci: 🐛 Fix YAML indentation for S3 backup
+- `2026-09-15` (`96f2a29`) : ci: 🔄 Intégration du système de backup S3 et Rollback 1 clic
+- **Modifications locales en cours (2 fichiers)** : `?? _SAFEPOINTS_/`, `?? docs/`
+<!-- ROBIN-AUTO-SYNC-END -->
 ---
 
 ## 📜 Journal des Versions (Changelog)
