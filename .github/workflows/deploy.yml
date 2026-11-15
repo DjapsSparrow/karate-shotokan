@@ -74,6 +74,7 @@ jobs:
 
       - name: 🚨 Notify Kuroko of failure
         if: failure()
+        continue-on-error: true
         env:
           WEBHOOK_URL: ${{ secrets.FAILURE_WEBHOOK_URL }}
         run: |
@@ -87,6 +88,7 @@ jobs:
 
       - name: Backup production build to Swiss Backup S3
         if: success()
+        continue-on-error: true
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_KEY }}
