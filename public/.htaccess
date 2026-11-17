@@ -52,18 +52,22 @@ RewriteRule ^(.*)$ $1.html [NC,L]
 Options -Indexes
 
 # Bloquer l'accès aux fichiers sensibles
-<FilesMatch "^\.|\.(json|config|mjs|yml|yaml|env|log|sh)$">
-    Order allow,deny
-    Deny from all
+<FilesMatch "^\.">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order deny,allow
+        Deny from all
+    </IfModule>
 </FilesMatch>
 
-# Protection spécifique package.json
-<Files "package.json">
-    Order allow,deny
-    Deny from all
-</Files>
-# SEO & Redirections
-# ----------------------------------------------------------------------
-
-# Missing pages or custom redirects
-# ----------------------------------------------------------------------
+<FilesMatch "(^(package(-lock)?|tsconfig)\.json$|\.(env.*|git.*|lock|yml|yaml|md|log|sql|sqlite|db|bak|conf|ini|sh|bash|astro)$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order deny,allow
+        Deny from all
+    </IfModule>
+</FilesMatch>

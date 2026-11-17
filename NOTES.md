@@ -1,15 +1,11 @@
 # 📝 Notes de Projet — Karate Shotokan
 
-# PHASE 1: ÉTAT ACTUEL
-- **Date** : 03 Mai 2026
-- **État de stabilité** : ✅ v2.2.7 stable — Retour client : Stats & Ceinture Jaune.
-- **Fichiers modifiés** : `src/components/PricingGrid.tsx`, `src/components/Testimonials.tsx`, `src/components/Hero.tsx`, `package.json`, `NOTES.md`.
-- **Résumé de Session (v1.9.6 -> v2.0.0)** :
--   **LANCEMENT OFFICIEL** : Migration de l'infrastructure de déploiement vers le domaine de production final. 
--   **SEO Sync** : Mise à jour de l'URL `site` dans Astro pour garantir un sitemap et des balises canoniques corrects.
--   **Déploiement** : Redirection du flux Rsync vers le dossier racine final sur Infomaniak.
-- **Objectif prochain** : Articles de blog SEO (structure /content/) et remplacement des bannières de ceintures restantes.
-- **Dernière action** : Correction des labels de prix et mise à jour des statistiques globales (7 formations, 200+ vidéos, 13 katas).
+# PHASE 1: ÉTAT ACTUEL & CONTEXTE OPÉRATIONNEL (VIVANT)
+- **Date** : 2026-11-17 (Migration Production Dédiée vers Cloud Managé Infomaniak 4x9nbc - Pa)
+- **Production Active** : **`https://karate-shotokan.fr/`** et `https://www.karate-shotokan.fr/` (SSL Let's Encrypt actif, HTTP/2 200 OK)
+- **Hébergement** : Cloud Managé Infomaniak (`4x9nbc.ftp.infomaniak.com`, cible : `sites/karate-shotokan.fr`) - Migré depuis l'ancien mutualisé `pl0pg8`
+- **État de stabilité** : ✅ v2.2.8 stable — Production live sur Cloud Infomaniak, CI/CD durcie avec clé ED25519 (`infomaniak_aefe_dep`), backup Swiss Backup S3 et workflow de rollback 1 clic.
+- **Stack** : Astro ^7.4.12 (SSG pur), React, Tailwind CSS, Sharp ^0.35.5, Node >= 22.12.0.
 
 
 <!-- ROBIN-AUTO-SYNC-START -->
