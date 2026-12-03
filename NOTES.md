@@ -1,10 +1,10 @@
 # 📝 Notes de Projet — Karate Shotokan
 
 # PHASE 1: ÉTAT ACTUEL & CONTEXTE OPÉRATIONNEL (VIVANT)
-- **Date** : 2026-11-17 (Migration Production Dédiée vers Cloud Managé Infomaniak 4x9nbc - Pa)
-- **Production Active** : **`https://karate-shotokan.fr/`** et `https://www.karate-shotokan.fr/` (SSL Let's Encrypt actif, HTTP/2 200 OK)
-- **Hébergement** : Cloud Managé Infomaniak (`4x9nbc.ftp.infomaniak.com`, cible : `sites/karate-shotokan.fr`) - Migré depuis l'ancien mutualisé `pl0pg8`
-- **État de stabilité** : ✅ v2.2.8 stable — Production live sur Cloud Infomaniak, CI/CD durcie avec clé ED25519 (`infomaniak_aefe_dep`), backup Swiss Backup S3 et workflow de rollback 1 clic.
+- **Date** : 2026-12-03 (Migration Production Cloud `4x9nbc` → Mutualisé Infomaniak `ky6gz` / `infomaniak-wp` pour libérer un slot Cloud)
+- **Production Active** : **`https://karate-shotokan.fr/`** et `https://www.karate-shotokan.fr/` (SSL Let's Encrypt, HTTP/2 200 OK)
+- **Hébergement** : Mutualisé Infomaniak (`ky6gz.ftp.infomaniak.com` / alias SSH `infomaniak-wp`, IP `185.125.27.47`, cible : `sites/karate-shotokan.fr`)
+- **État de stabilité** : ✅ v2.2.8 stable — Production live sur Mutualisé Infomaniak, CI/CD durcie avec clé ED25519 (`infomaniak_mutualise_wp`), backup Swiss Backup S3 et workflow de rollback 1 clic.
 - **Stack** : Astro ^7.4.12 (SSG pur), React, Tailwind CSS, Sharp ^0.35.5, Node >= 22.12.0.
 
 

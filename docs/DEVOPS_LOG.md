@@ -1,4 +1,10 @@
 # 🛠️ Journal SysAdmin & DevOps (Pa)
+## 2026-12-03 — Migration Production Cloud (`4x9nbc`) → Mutualisé Infomaniak (`ky6gz` / `infomaniak-wp`)
+- [x] Synchronisation des 22 Mo vers `infomaniak-wp:sites/karate-shotokan.fr` (IP `185.125.27.47`)
+- [x] Retrait du site sur Cloud `Webomatik-Sites` + suppression du dossier `sites/karate-shotokan.fr` sur `4x9nbc.ftp.infomaniak.com`
+- [x] Mise à jour des secrets GitHub (`SSH_HOST`, `SSH_USER`, `SSH_PATH`, `SSH_PRIVATE_KEY`) vers `ky6gz.ftp.infomaniak.com` / `ky6gz_antigravity` / `~/.ssh/infomaniak_mutualise_wp`
+- [x] Vérification DNS (`A 185.125.27.47` / `AAAA 2001:1600:0:aaaa::80:8c`) et HTTP/2 200 OK
+
 ## 2026-11-17T13:38:00+01:00 — Migration Production Dédiée vers Cloud Managé Infomaniak (karate-shotokan.fr)
 
 ### Actions Réalisées
